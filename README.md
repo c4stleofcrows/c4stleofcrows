@@ -2,8 +2,8 @@
 <p align="center">
 <img width=1000 src="https://64.media.tumblr.com/6ab6acbf56844af07421aa4cde705355/c1b811ac04ac224c-36/s2048x3072/a9fb4f4f43372fa71881b7b6ed89616592eca961.pnj">
 
-<p align="center">
-<img height=300 src="https://files.catbox.moe/6piyc8.webp">
+[<img width="1024" height="493" alt="image" src="https://github.com/user-attachments/assets/4658a47a-d501-40bc-9846-824d90675f47" />](https://files.catbox.moe/6892tf.png)
+
 
 <p align="center">
 <img width=1000 src="https://64.media.tumblr.com/6ab6acbf56844af07421aa4cde705355/c1b811ac04ac224c-36/s2048x3072/a9fb4f4f43372fa71881b7b6ed89616592eca961.pnj">
