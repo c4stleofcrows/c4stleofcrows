@@ -42,8 +42,13 @@
 </p>
 
 <p align="center">
-  <a href="https://c4stleofcrows.atabook.org/">ata</a> • <a href="https://guns.lol/c4stle">guns</a> • <a href="https://c4stleofcrows.straw.page/">straw</a>
+  <a href="https://c4stleofcrows.atabook.org/">ata</a> • <a href="https://guns.lol/gh0striders">guns</a> • <a href="https://c4stleofcrows.straw.page/">straw</a> • <a href="https://rentry.co/c4stleofcrows">rentry</a>
 </p>
+
+<p align="center">
+  $\color{#FFCF69}\textsf{𝚃𝚑𝚊𝚗𝚔}$ $\color{#FFCF69}\textsf{𝚢𝚘𝚞}$ $\color{#FFCF69}\textsf{𝚝𝚘}$ <a href="https://github.com/70smusic">@70smusic</a> $\color{#FFCF69}\textsf{𝚏𝚘𝚛}$ $\color{#FFCF69}\textsf{𝚖𝚊𝚔𝚒𝚗𝚐}$ $\color{#FFCF69}\textsf{𝚖𝚢}$ $\color{#FFCF69}\textsf{𝚛𝚎𝚗𝚝𝚛𝚢}$ $\color{#FFCF69}\textsf{𝚏𝚘𝚛}$ $\color{#FFCF69}\textsf{𝚖𝚎!}$
+</p>
+
 
 <p align="center">
   <u>$\color{#DB9500}\textsf{𝙔𝙤𝙪}$ $\color{#DB9500}\textsf{𝙘𝙖𝙣'𝙩}$ $\color{#DB9500}\textsf{𝙬𝙖𝙩𝙘𝙝}$ $\color{#DB9500}\textsf{𝙛𝙧𝙤𝙢}$ $\color{#DB9500}\textsf{𝙖𝙗𝙤𝙫𝙚}$ $\color{#DB9500}\textsf{𝙖𝙣𝙙}$ $\color{#DB9500}\textsf{𝙠𝙚𝙚𝙥}$ $\color{#DB9500}\textsf{𝙮𝙤𝙪𝙧}$ $\color{#DB9500}\textsf{𝙩𝙚𝙣}$ $\color{#DB9500}\textsf{𝙩𝙤𝙚𝙨}$ $\color{#DB9500}\textsf{𝙞𝙣}$ $\color{#DB9500}\textsf{𝙩𝙝𝙚}$ $\color{#DB9500}\textsf{𝙨𝙖𝙣𝙙.}$</u>
