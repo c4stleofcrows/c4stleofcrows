@@ -7,6 +7,16 @@
 
 <p align="center">
 <img src="https://media.discordapp.net/attachments/1085177298287870035/1585513116425257070/IMG_5826.png?ex=6b2defa8&amp;is=6b2c9e28&amp;hm=fc39569ad45f8a1a74dd947385c36a2526f7f471fe4a2bfefae83c49112a895c&amp;format=webp&amp;quality=lossless&amp;width=1536&amp;height=124" alt="Image"/>
+
+<p align="center">
+  <u>$\color{#FFCF69}\textsf{𝙲𝚘𝚕𝚘𝚞𝚛}$ $\color{#FFCF69}\textsf{𝚖𝚢}$ $\color{#FFCF69}\textsf{𝚝𝚛𝚎𝚎…}$</u> </a><a href="https://colormytree.me/2026/01JEK7CTEGR477CVXK46EVJ5RV">tree</a>
+</p>
+
+<p align="center">
+  $\color{#FFCF69}\textsf{𝙼𝚘𝚘𝚝𝚜:}$  <a href="https://github.com/70smusic">@70smusic</a>, <a href="https://github.com/empathwl">@empathwl</a>, <a href="https://github.com/GhostBuzter">@GhostBuzter</a>,  <a href="https://github.com/CryptidSmile">@CryptidSmile</a>, <a href="https://github.com/shaiiraviolii">@shaiiraviolii</a> / <a href="https://github.com/skullprotocol">@skullprotocol</a>, <a href="https://github.com/ItzSpringle">@ItzSpringle</a>
+</p>
+
+  
 <p align="center">
   <u>$\color{#DB9500}\textsf{𝘾𝙡𝙤𝙨𝙚}$ $\color{#DB9500}\textsf{𝙮𝙤𝙪𝙧}$ $\color{#DB9500}\textsf{𝙚𝙮𝙚𝙨..}$ $\color{#DB9500}\textsf{𝙇𝙤𝙤𝙠}$ $\color{#DB9500}\textsf{𝙖𝙩}$ $\color{#DB9500}\textsf{𝙖𝙡𝙡}$ $\color{#DB9500}\textsf{𝙩𝙝𝙚𝙨𝙚}$ $\color{#DB9500}\textsf{𝙡𝙤𝙨𝙚𝙧𝙨,}$ $\color{#DB9500}\textsf{𝙮𝙤𝙪'𝙡𝙡}$ $\color{#DB9500}\textsf{𝙛𝙞𝙣𝙙}$ $\color{#DB9500}\textsf{𝙩𝙝𝙚𝙢}$ $\color{#DB9500}\textsf{𝙚𝙫𝙚𝙧𝙮𝙬𝙝𝙚𝙧𝙚.}$</u>
 </p>
